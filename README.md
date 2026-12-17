@@ -50,3 +50,10 @@ runs two jobs in parallel.
 ```bash
 npx --yes markdownlint-cli2@0.24.0 "**/*.md"
 ```
+
+## Author
+
+Mohammed Kabha
+
+- GitHub: <https://github.com/Kabha1>
+- LinkedIn: <https://www.linkedin.com/in/muhammad-kabha-7b0a19421>
